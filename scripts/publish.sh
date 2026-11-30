@@ -28,7 +28,7 @@ npx quartz build
 
 echo "=== Upload Webgo ==="
 rsync -avz --delete \
-public/ webgo:~/www/krich.eu
+public/ webgo:~/www/vermietung.krich.eu
 
 
 echo "=== Fertig ==="

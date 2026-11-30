@@ -56,7 +56,7 @@ export default function GardenHeader({ slug }: GardenHeaderProps) {
           </>
         ) : (
           <>
-            <a href="/Beratung/">Systemische Beratung</a>
+            <a href="https://beratung.krich.eu" class="garden-header-link">Systemische Beratung</a>
             <a href="/vermietung/">Vermietung</a>
             <a href="/ueber-mich/">Über mich</a>
             <a href="/Kontakt/" class="garden-nav__kontakt">Kontakt</a>
